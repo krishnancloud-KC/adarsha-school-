@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adarsha English Medium High School | Chintalapudi</title>
+<meta name="description" content="Adarsha English Medium High School, Chintalapudi, Eluru District, Andhra Pradesh — Academics, Activities, Gallery, Admissions & Contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#134E4A;
+    --teal-2:#1C6B64;
+    --marigold:#F0A93A;
+    --coral:#E8734F;
+    --cream:#FFF8EC;
+    --paper:#FFFFFF;
+    --text:#26313A;
+    --muted:#6B7480;
+    --line:#EDE3CC;
+    --radius:16px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto;}*{transition:none !important;animation:none !important;}}
+  body{margin:0;font-family:'Inter',sans-serif;color:var(--text);background:var(--cream);line-height:1.6;}
+  h1,h2,h3{font-family:'Baloo 2',sans-serif;color:var(--teal);margin:0 0 .35em;}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 20px;}
+  a{color:inherit;}
+  .fill{display:inline-block;border:1.5px dashed #C98E1F;background:#FBF1DC;color:#8A5F0E;padding:1px 8px;border-radius:6px;font-size:.9em;font-weight:600;}
+  .fill-block{border:1.5px dashed #C98E1F;background:#FBF1DC;color:#8A5F0E;padding:10px 13px;border-radius:9px;font-size:.9em;margin-top:12px;}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:100;background:rgba(255,248,236,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;}
+  .brand-mark{width:44px;height:44px;border-radius:12px;background:var(--teal);color:var(--marigold);display:flex;align-items:center;justify-content:center;font-family:'Baloo 2',sans-serif;font-weight:800;font-size:17px;}
+  .brand-text{font-family:'Baloo 2',sans-serif;font-weight:700;font-size:16.5px;color:var(--teal);line-height:1.25;}
+  .brand-text small{display:block;font-family:'Inter',sans-serif;font-weight:500;font-size:12px;color:var(--muted);}
+  nav.links{display:flex;gap:28px;align-items:center;}
+  nav.links a{text-decoration:none;color:var(--text);font-weight:600;font-size:14.5px;}
+  nav.links a:hover{color:var(--teal);}
+  .cta-btn{background:var(--marigold);color:var(--teal);padding:10px 18px;border-radius:999px;font-weight:800;font-size:14px;text-decoration:none;}
+  .cta-btn:hover{background:#F5BC5F;}
+  .burger{display:none;background:none;border:1.5px solid var(--teal);border-radius:8px;width:40px;height:40px;position:relative;cursor:pointer;}
+  .burger span,.burger::before,.burger::after{content:"";position:absolute;left:9px;right:9px;height:2px;background:var(--teal);}
+  .burger::before{top:13px;} .burger span{top:19px;} .burger::after{top:25px;}
+  #mlinks{display:none;}
+  @media (max-width:840px){
+    nav.links{display:none;} .burger{display:block;}
+    header.open #mlinks{display:flex;flex-direction:column;gap:2px;padding:8px 0 16px;border-top:1px solid var(--line);}
+    header.open #mlinks a{padding:11px 4px;text-decoration:none;color:var(--text);font-weight:600;border-bottom:1px solid var(--line);}
+    header.open #mlinks .cta-btn{margin-top:8px;text-align:center;}
+  }
+
+  /* Hero */
+  .hero{padding:56px 0 40px;}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:38px;align-items:center;}
+  @media (max-width:900px){.hero .wrap{grid-template-columns:1fr;} .hero{padding:36px 0 20px;}}
+  .tag{display:inline-block;background:#E6F2EE;color:var(--teal-2);font-weight:700;font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;padding:6px 14px;border-radius:999px;margin-bottom:16px;}
+  .hero h1{font-size:clamp(28px,4.2vw,42px);line-height:1.15;}
+  .hero p{color:var(--muted);max-width:46ch;font-size:16.5px;margin:12px 0 26px;}
+  .hero-ctas{display:flex;gap:12px;flex-wrap:wrap;}
+  .btn-outline{border:1.5px solid var(--teal);color:var(--teal);padding:10px 18px;border-radius:999px;text-decoration:none;font-weight:700;font-size:14px;}
+  .btn-outline:hover{background:var(--teal);color:#fff;}
+  .hero-art{background:linear-gradient(160deg,#E9F3EF,#FCEFD8);border-radius:24px;padding:18px;}
+  .hero-art svg{width:100%;height:auto;display:block;}
+
+  .trust-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px;}
+  .trust-chip{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 16px;font-size:13px;font-weight:600;color:var(--teal);display:flex;align-items:center;gap:8px;}
+
+  section{padding:64px 0;}
+  section.soft{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .kicker{color:var(--coral);font-weight:800;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px;}
+  .head{max-width:640px;margin:0 auto 36px;text-align:center;}
+  .head p{color:var(--muted);margin:0;}
+
+  /* About */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;}
+  @media (max-width:840px){.about-grid{grid-template-columns:1fr;}}
+  .about-art{background:linear-gradient(160deg,#FCEFD8,#E9F3EF);border-radius:20px;padding:16px;}
+  .about-art svg{width:100%;height:auto;display:block;}
+
+  /* cards */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+  @media (max-width:840px){.grid-3{grid-template-columns:1fr 1fr;}}
+  @media (max-width:560px){.grid-3{grid-template-columns:1fr;}}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:22px;}
+  .card .ic{width:42px;height:42px;border-radius:10px;background:#E6F2EE;color:var(--teal);display:flex;align-items:center;justify-content:center;margin-bottom:12px;font-size:19px;}
+  .card h3{font-size:16.5px;margin-bottom:5px;}
+  .card p{font-size:14px;color:var(--muted);margin:0;}
+
+  /* Activities */
+  .activity-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;}
+  @media (max-width:840px){.activity-grid{grid-template-columns:1fr;}}
+  .activity-art{background:linear-gradient(160deg,#E9F3EF,#FCEFD8);border-radius:20px;padding:16px;}
+  .activity-art svg{width:100%;height:auto;display:block;}
+  .chip-list{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;}
+  .chip{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:13.5px;font-weight:600;color:var(--teal-2);}
+
+  /* Gallery */
+  .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;}
+  @media (max-width:840px){.gallery{grid-template-columns:repeat(3,1fr);}}
+  @media (max-width:560px){.gallery{grid-template-columns:repeat(2,1fr);}}
+  .gtile{aspect-ratio:1/1;border-radius:12px;border:1px dashed #C9B77D;background:repeating-linear-gradient(135deg,#FCEFD8,#FCEFD8 10px,#F3DFAE 10px,#F3DFAE 20px);display:flex;align-items:center;justify-content:center;color:#8A6F2E;font-size:12.5px;text-align:center;padding:8px;}
+
+  /* Admissions */
+  .admit-box{background:linear-gradient(120deg,var(--teal),var(--teal-2));color:#fff;border-radius:22px;padding:36px 30px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:18px;}
+  .admit-box h2{color:#fff;margin:0;}
+  .admit-box p{color:#D9EAE5;margin:6px 0 0;font-size:14.5px;}
+  .admit-box .cta-btn{background:#fff;color:var(--teal);}
+
+  /* Contact */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;}
+  @media (max-width:840px){.contact-grid{grid-template-columns:1fr;}}
+  .info-list{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:16px;}
+  .info-list li{display:flex;gap:12px;}
+  .info-list .ic{flex:none;width:36px;height:36px;border-radius:9px;background:#E6F2EE;color:var(--teal);display:flex;align-items:center;justify-content:center;font-size:17px;}
+  .info-list .lbl{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;font-weight:700;}
+  .info-list .val{font-size:14.5px;}
+  form.cform{display:grid;gap:12px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:24px;}
+  .field{display:grid;gap:5px;}
+  .field label{font-size:12.5px;font-weight:700;color:var(--teal);}
+  .field input,.field textarea{padding:10px 12px;border-radius:9px;border:1.5px solid var(--line);font-family:inherit;font-size:14px;}
+  .field input:focus,.field textarea:focus{outline:2px solid var(--marigold);border-color:var(--marigold);}
+  .submit-btn{background:var(--teal);color:#fff;border:none;padding:12px 18px;border-radius:9px;font-weight:700;font-size:14.5px;cursor:pointer;}
+  .submit-btn:hover{background:var(--teal-2);}
+  .map-link{display:inline-flex;gap:8px;margin-top:14px;font-weight:700;color:var(--teal);text-decoration:none;border-bottom:2px solid var(--marigold);}
+
+  footer{background:var(--teal);color:#D9EAE5;padding:34px 0;text-align:center;font-size:13px;}
+  footer .fname{color:#fff;font-family:'Baloo 2',sans-serif;font-weight:700;margin-bottom:6px;}
+
+  .wa-float{position:fixed;bottom:20px;right:20px;background:var(--coral);color:#fff;width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 8px 20px rgba(0,0,0,.22);font-size:24px;}
+</style>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="wrap nav">
+    <a href="#home" class="brand">
+      <span class="brand-mark">AE</span>
+      <span class="brand-text">Adarsha English Medium<small>High School, Chintalapudi</small></span>
+    </a>
+    <nav class="links">
+      <a href="#about">About</a>
+      <a href="#academics">Academics</a>
+      <a href="#activities">Activities</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#admissions">Admissions</a>
+      <a href="#contact">Contact</a>
+      <a href="#admissions" class="cta-btn">Enquire Now</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span></button>
+  </div>
+  <div class="wrap" id="mlinks">
+    <a href="#about">About</a>
+    <a href="#academics">Academics</a>
+    <a href="#activities">Activities</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#admissions">Admissions</a>
+    <a href="#contact">Contact</a>
+    <a href="#admissions" class="cta-btn">Enquire Now</a>
+  </div>
+</header>
+
+<!-- HOME -->
+<section id="home" class="hero">
+  <div class="wrap">
+    <div>
+      <span class="tag">Chintalapudi · Eluru District · Andhra Pradesh</span>
+      <h1>A caring English-medium school for your child</h1>
+      <p>Adarsha English Medium High School gives students in Chintalapudi and nearby villages a warm, disciplined place to learn, play and grow.</p>
+      <div class="hero-ctas">
+        <a href="#admissions" class="cta-btn">Enquire About Admissions</a>
+        <a href="#about" class="btn-outline">About the School</a>
+      </div>
+      <div class="trust-row">
+        <div class="trust-chip">🏫 English Medium</div>
+        <div class="trust-chip">🆔 UDISE+ 28150902851</div>
+        <div class="trust-chip">📍 Chintalapudi, Eluru Dist.</div>
+      </div>
+    </div>
+    <div class="hero-art">
+      <!-- Illustration: children reading under a tree -->
+      <svg viewBox="0 0 480 380" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="240" cy="190" r="170" fill="#FCEFD8"/>
+        <circle cx="365" cy="70" r="34" fill="#F0A93A"/>
+        <ellipse cx="240" cy="330" rx="190" ry="22" fill="#DCEDE5"/>
+        <!-- tree -->
+        <rect x="90" y="150" width="16" height="120" rx="6" fill="#8B5A2B"/>
+        <circle cx="98" cy="120" r="58" fill="#2E7D5B"/>
+        <circle cx="55" cy="150" r="40" fill="#35916A"/>
+        <circle cx="140" cy="150" r="40" fill="#35916A"/>
+        <!-- child 1 sitting reading -->
+        <g>
+          <ellipse cx="210" cy="298" rx="34" ry="10" fill="#D8E6DC"/>
+          <path d="M185 260c0-14 12-24 27-24s27 10 27 24v20h-54z" fill="#E8734F"/>
+          <circle cx="212" cy="222" r="20" fill="#3A2A20"/>
+          <circle cx="212" cy="226" r="16" fill="#F3C9A0"/>
+          <rect x="192" y="252" width="42" height="28" rx="6" fill="#F5F0E4"/>
+          <path d="M192 254 212 262 232 254" stroke="#C9B77D" stroke-width="2" fill="none"/>
+        </g>
+        <!-- child 2 sitting reading -->
+        <g>
+          <ellipse cx="290" cy="300" rx="36" ry="10" fill="#D8E6DC"/>
+          <path d="M263 262c0-15 12-25 28-25s28 10 28 25v20h-56z" fill="#1C6B64"/>
+          <circle cx="291" cy="224" r="20" fill="#4A2E18"/>
+          <circle cx="291" cy="228" r="16" fill="#F3C9A0"/>
+          <rect x="270" y="254" width="44" height="28" rx="6" fill="#F5F0E4"/>
+          <path d="M270 256 291 264 313 256" stroke="#C9B77D" stroke-width="2" fill="none"/>
+        </g>
+        <!-- books stack -->
+        <rect x="150" y="290" width="30" height="8" rx="2" fill="#F0A93A"/>
+        <rect x="150" y="298" width="30" height="8" rx="2" fill="#E8734F"/>
+        <rect x="150" y="306" width="30" height="8" rx="2" fill="#1C6B64"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="soft">
+  <div class="wrap about-grid">
+    <div class="about-art">
+      <!-- Illustration: classroom -->
+      <svg viewBox="0 0 480 340" xmlns="http://www.w3.org/2000/svg">
+        <rect x="0" y="0" width="480" height="340" rx="20" fill="#F2E9CE"/>
+        <rect x="40" y="40" width="220" height="110" rx="8" fill="#134E4A"/>
+        <rect x="55" y="55" width="60" height="8" rx="3" fill="#F0A93A"/>
+        <rect x="55" y="75" width="150" height="8" rx="3" fill="#DCEDE5"/>
+        <rect x="55" y="92" width="120" height="8" rx="3" fill="#DCEDE5"/>
+        <!-- teacher -->
+        <circle cx="310" cy="95" r="17" fill="#4A2E18"/>
+        <circle cx="310" cy="99" r="13" fill="#F3C9A0"/>
+        <path d="M288 150c0-14 10-24 22-24s22 10 22 24v18h-44z" fill="#E8734F"/>
+        <!-- desks with students -->
+        <g>
+          <rect x="70" y="230" width="70" height="10" rx="3" fill="#8B5A2B"/>
+          <circle cx="95" cy="205" r="14" fill="#3A2A20"/>
+          <circle cx="95" cy="208" r="11" fill="#F3C9A0"/>
+          <path d="M80 236c0-10 7-17 15-17s15 7 15 17v0h-30z" fill="#1C6B64"/>
+        </g>
+        <g>
+          <rect x="170" y="230" width="70" height="10" rx="3" fill="#8B5A2B"/>
+          <circle cx="195" cy="205" r="14" fill="#5A3A22"/>
+          <circle cx="195" cy="208" r="11" fill="#F3C9A0"/>
+          <path d="M180 236c0-10 7-17 15-17s15 7 15 17v0h-30z" fill="#F0A93A"/>
+        </g>
+        <g>
+          <rect x="270" y="230" width="70" height="10" rx="3" fill="#8B5A2B"/>
+          <circle cx="295" cy="205" r="14" fill="#2E2016"/>
+          <circle cx="295" cy="208" r="11" fill="#F3C9A0"/>
+          <path d="M280 236c0-10 7-17 15-17s15 7 15 17v0h-30z" fill="#E8734F"/>
+        </g>
+      </svg>
+    </div>
+    <div>
+      <div class="kicker">School Introduction</div>
+      <h2>Who we are</h2>
+      <p style="color:var(--muted);">Adarsha English Medium High School is located in Chintalapudi, Eluru District, Andhra Pradesh, and provides English-medium schooling to students of the local community.</p>
+      <div class="fill-block">✎ Add the school's founding year, founder/management, principal's name and vision here once confirmed.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ACADEMICS -->
+<section id="academics">
+  <div class="wrap">
+    <div class="head">
+      <div class="kicker">Academics</div>
+      <h2>Focused on strong fundamentals</h2>
+      <p>Confirm each item below with your school's actual academic details.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card"><div class="ic">📘</div><h3>Classes Offered</h3><p class="fill">Confirm e.g. VI–X</p></div>
+      <div class="card"><div class="ic">📝</div><h3>Board / Syllabus</h3><p class="fill">Confirm board affiliation</p></div>
+      <div class="card"><div class="ic">👩‍🏫</div><h3>Faculty</h3><p class="fill">Add teacher details</p></div>
+      <div class="card"><div class="ic">🏫</div><h3>Classrooms</h3><p class="fill">Add facility details</p></div>
+      <div class="card"><div class="ic">💻</div><h3>Computer Lab</h3><p class="fill">Add facility details</p></div>
+      <div class="card"><div class="ic">📚</div><h3>Library</h3><p class="fill">Add facility details</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ACTIVITIES & SPORTS -->
+<section id="activities" class="soft">
+  <div class="wrap activity-grid">
+    <div>
+      <div class="kicker">Activities & Sports</div>
+      <h2>Growing beyond books</h2>
+      <p style="color:var(--muted);">Add the real sports, games and cultural activities your school conducts.</p>
+      <div class="chip-list">
+        <span class="chip fill">Add sport/game</span>
+        <span class="chip fill">Add cultural event</span>
+        <span class="chip fill">Add annual day / festival</span>
+      </div>
+    </div>
+    <div class="activity-art">
+      <!-- Illustration: outdoor games + cultural activity -->
+      <svg viewBox="0 0 480 340" xmlns="http://www.w3.org/2000/svg">
+        <rect x="0" y="0" width="480" height="340" rx="20" fill="#E9F3EF"/>
+        <ellipse cx="240" cy="300" rx="200" ry="20" fill="#D8E6DC"/>
+        <!-- sun -->
+        <circle cx="410" cy="55" r="26" fill="#F0A93A"/>
+        <!-- running child -->
+        <g>
+          <circle cx="120" cy="150" r="16" fill="#3A2A20"/>
+          <circle cx="120" cy="154" r="12" fill="#F3C9A0"/>
+          <path d="M108 176c4-10 12-14 18-14s16 4 20 14l10 30-14 4-8-18-8 22-16-2 8-24-10-12z" fill="#E8734F"/>
+        </g>
+        <!-- ball -->
+        <circle cx="200" cy="270" r="16" fill="#F0A93A" stroke="#8A5F0E" stroke-width="2"/>
+        <!-- child kicking -->
+        <g>
+          <circle cx="230" cy="200" r="16" fill="#4A2E18"/>
+          <circle cx="230" cy="204" r="12" fill="#F3C9A0"/>
+          <path d="M215 226c3-10 10-14 15-14s13 4 16 14v20l24 14-6 12-32-16v-30z" fill="#1C6B64"/>
+        </g>
+        <!-- cultural dancer -->
+        <g>
+          <circle cx="340" cy="150" r="16" fill="#2E2016"/>
+          <circle cx="340" cy="154" r="12" fill="#F3C9A0"/>
+          <path d="M320 180c5-12 12-16 20-16s15 4 20 16l16 26-12 8-14-18v40h-20v-40l-14 18-12-8z" fill="#E8734F"/>
+          <path d="M300 210q40 20 80 0" stroke="#F0A93A" stroke-width="6" fill="none" stroke-linecap="round"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="wrap">
+    <div class="head">
+      <div class="kicker">Gallery</div>
+      <h2>School Gallery</h2>
+      <p>Replace each tile with a real photograph from the school.</p>
+    </div>
+    <div class="gallery">
+      <div class="gtile">Photo 1</div>
+      <div class="gtile">Photo 2</div>
+      <div class="gtile">Photo 3</div>
+      <div class="gtile">Photo 4</div>
+    </div>
+  </div>
+</section>
+
+<!-- ADMISSIONS -->
+<section id="admissions" class="soft">
+  <div class="wrap">
+    <div class="admit-box">
+      <div>
+        <h2>Admissions Open</h2>
+        <p>Contact the school office for seat availability and the admission process.</p>
+      </div>
+      <a href="#contact" class="cta-btn">Enquire Now</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <div class="kicker">Contact</div>
+      <h2>Get in Touch</h2>
+      <ul class="info-list">
+        <li><span class="ic">📍</span><div><div class="lbl">Address</div><div class="val">Chintalapudi, Eluru District, AP<br><span class="fill">Add full address & PIN</span></div></div></li>
+        <li><span class="ic">📞</span><div><div class="lbl">Phone</div><div class="val"><span class="fill">Add phone number</span></div></div></li>
+        <li><span class="ic">✉️</span><div><div class="lbl">Email</div><div class="val"><span class="fill">Add email address</span></div></div></li>
+      </ul>
+      <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Adarsha+English+Medium+High+School+Chintalapudi+Eluru+District">📍 Find us on Google Maps →</a>
+    </div>
+    <form class="cform" onsubmit="event.preventDefault(); alert('Thanks! Connect this form to your email/WhatsApp — see code comment.');">
+      <!-- Connect this form to Formspree / email / WhatsApp with the school's real number -->
+      <div class="field"><label for="n">Name</label><input id="n" required></div>
+      <div class="field"><label for="p">Phone</label><input id="p" type="tel" required></div>
+      <div class="field"><label for="m">Message</label><textarea id="m" rows="3"></textarea></div>
+      <button class="submit-btn">Send Enquiry</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fname">Adarsha English Medium High School</div>
+    <div>Chintalapudi, Eluru District, Andhra Pradesh · UDISE+ 28150902851</div>
+    <div style="margin-top:10px;opacity:.75;">© <span id="yr"></span> — verify all details before publishing.</div>
+  </div>
+</footer>
+
+<a class="wa-float" href="#contact" aria-label="Contact us">💬</a>
+
+<script>
+  const hdr=document.getElementById('hdr'), burger=document.getElementById('burger');
+  burger.addEventListener('click',()=>{const o=hdr.classList.toggle('open');burger.setAttribute('aria-expanded',o);});
+  document.querySelectorAll('#mlinks a').forEach(a=>a.addEventListener('click',()=>hdr.classList.remove('open')));
+  document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
